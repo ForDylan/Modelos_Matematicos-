@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Generador LCG — Modo Hacker</title>
+    <link rel="stylesheet" href="Assets/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="JavaScrip/Logic.js" defer></script>
+</head>
+<body>
+<div class="background"></div>
+
+<div class="container">
+    <canvas id="particles-bg"></canvas>
+    <h1 class="glow">⚡ Generador Congruencial Lineal (LCG)</h1>
+
+    <div class="card">
+        <div class="inputs">
+            <label>Semilla (X₀):</label>
+            <input type="number" id="seed" value="1">
+
+            <label>Constante multiplicativa (a):</label>
+            <input type="number" id="a" value="5">
+
+            <label>Constante aditiva (c):</label>
+            <input type="number" id="c" value="3">
+
+            <label>Módulo (m):</label>
+            <input type="number" id="m" value="16">
+
+            <label>Cantidad de números:</label>
+            <input type="number" id="n" value="10">
+
+            <button id="generate">🚀 Generar</button>
+        </div>
+
+        <div class="result">
+            <h3>📊 Resultados</h3>
+            <table id="resultTable">
+                <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Xₙ</th>
+                    <th>Rₙ</th>
+                </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <canvas id="chart"></canvas>
+</div>
+</body>
+</html>
